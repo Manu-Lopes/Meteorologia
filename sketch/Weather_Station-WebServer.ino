@@ -14,7 +14,7 @@ DHT dht(DHTPIN, DHTTYPE);
 #define TRIG_PIN 26
 #define ECHO_PIN 27 // Corrigido: movido do GPIO 32 para evitar conflito com o DHT22
 
-const char* ssid = "Academico";
+const char* ssid = "Academico123";
 const char* password = "AcaPass@177";
 
 unsigned long channelNumber = 3597495;
